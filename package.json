@@ -1,0 +1,68 @@
+{
+  "name": "forage-cli",
+  "version": "0.1.0",
+  "description": "A sleek terminal UI for exploring, searching, and managing npm packages",
+  "type": "module",
+  "bin": {
+    "forage": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsx src/cli.tsx",
+    "dev:watch": "tsx watch src/cli.tsx",
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ./src",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "pnpm typecheck && pnpm lint && pnpm build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/starmorph/forage-cli.git"
+  },
+  "homepage": "https://github.com/starmorph/forage-cli#readme",
+  "bugs": "https://github.com/starmorph/forage-cli/issues",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "npm",
+    "tui",
+    "cli",
+    "registry",
+    "packages",
+    "search",
+    "terminal",
+    "explorer",
+    "interactive",
+    "terminal-ui",
+    "package-manager",
+    "ink",
+    "node"
+  ],
+  "author": "starmorph",
+  "license": "MIT",
+  "dependencies": {
+    "@inkjs/ui": "^2.0.0",
+    "clipboardy": "^5.3.1",
+    "ink": "^6.8.0",
+    "marked": "^16.4.2",
+    "marked-terminal": "^7.3.0",
+    "meow": "^13.2.0",
+    "open": "^11.0.0",
+    "react": "^19.1.0",
+    "zustand": "^5.0.11"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^25.3.0",
+    "@types/react": "^19.1.0",
+    "eslint": "^9.0.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.0.0"
+  }
+}
