@@ -2,6 +2,8 @@
 
 A sleek terminal UI for exploring, searching, and managing npm packages. Think [crates-tui](https://github.com/ratatui/crates-tui) but for npm.
 
+<img width="1312" height="328" alt="Screenshot 2026-02-27 at 2 20 13 PM" src="https://github.com/user-attachments/assets/413234d1-bdcb-4146-9f8d-246dda722614" />
+
 ## Features
 
 - **Discovery Dashboard** — Popular packages, curated categories, and local project summary at a glance
@@ -85,6 +87,7 @@ forage react
 Forage uses the public [npm registry API](https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md) and [npm downloads API](https://github.com/npm/registry/blob/main/docs/download-counts.md). No authentication required. All data is fetched in real-time with no local caching between sessions.
 
 Local project detection reads `package.json` from your current working directory and detects your package manager via lock files (`pnpm-lock.yaml`, `yarn.lock`, or falls back to npm).
+
 
 ## Built With
 
